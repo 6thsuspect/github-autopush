@@ -1,0 +1,35 @@
+# Windows / OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Temporary / log files
+*.tmp
+*.temp
+*.log
+~$*
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Dependencies & build folders
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+*.exe
+*.dll
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.suo
+*.user
